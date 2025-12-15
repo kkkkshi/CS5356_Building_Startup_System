@@ -1,0 +1,12 @@
+[
+    {
+        "name": "Product 1",
+        "price": "$10",
+        "paymentLink": "TODO-replacement"
+    },
+        {
+        "name": "Product 2",
+        "price": "$5",
+        "paymentLink": "TODO-replacement"
+    }
+]
