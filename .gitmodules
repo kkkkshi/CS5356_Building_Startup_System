@@ -1,0 +1,18 @@
+[submodule "3.11"]
+	path = 3.11
+	url = https://github.com/kkkkshi/CS5356_3.11.git
+[submodule "nextjs-firebase-auth2"]
+	path = nextjs-firebase-auth2
+	url = https://github.com/kkkkshi/CS5356_nextjs-firebase-auth2.git
+[submodule "milestone-1-KKKKSHI30"]
+	path = milestone-1-KKKKSHI30
+	url = https://github.com/kkkkshi/CS5356_milestone-1.git
+[submodule "milestone-2-KKKKSHI30"]
+	path = milestone-2-KKKKSHI30
+	url = https://github.com/kkkkshi/CS5356_milestone-2.git
+[submodule "milestone-3-passed9-9"]
+	path = milestone-3-passed9-9
+	url = https://github.com/kkkkshi/CS5356_milestone-3-passed9-9.git
+[submodule "milestone-3-alignai"]
+	path = milestone-3-alignai
+	url = https://github.com/kkkkshi/milestone-3-alignai.git
